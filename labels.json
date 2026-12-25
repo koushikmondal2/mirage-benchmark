@@ -1,0 +1,13 @@
+{
+  "_classes": {
+    "stop sign": ["sign"],
+    "pole": ["post"]
+  },
+  "stop.jpg": {
+    "objects": [
+      {"name": "stop sign"},
+      {"name": "pole"}
+    ],
+    "text": ["ARRÊT"]
+  }
+}
